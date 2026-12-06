@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AdsLab | نبني حضورك الرقمي باحترافية 🎯</title>
+  <meta name="description" content="AdsLab | نبني حضورك الرقمي باحترافية - تصميم مواقع إلكترونية، فيديوهات إعلانية، وإطلاق وإدارة الحملات الممولة في الجزائر." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Cairo', 'sans-serif'],
+            latin: ['Plus Jakarta Sans', 'sans-serif']
+          },
+          colors: {
+            adsBg: '#06080D',
+            adsCard: '#0E121B',
+            adsPrimary: '#6366F1',
+            adsAccent: '#10B981'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Cairo', sans-serif; background-color: #06080D; color: #F8FAFC; }
+    .hero-mesh {
+      background-image:
+        radial-gradient(at 85% 5%, rgba(99, 102, 241, 0.25) 0px, transparent 50%),
+        radial-gradient(at 10% 55%, rgba(16, 185, 129, 0.16) 0px, transparent 50%);
+    }
+    .bento-card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.045) 0%, rgba(255,255,255,0.015) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .bento-card:hover {
+      border-color: rgba(99, 102, 241, 0.55);
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px -20px rgba(99, 102, 241, 0.35);
+    }
+  </style>
+</head>
+<body class="antialiased hero-mesh selection:bg-adsPrimary selection:text-white">
+
+  <!-- الشريط العلوي للتواصل السريع -->
+  <div class="bg-adsCard border-b border-white/5 text-[11px] sm:text-xs py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2 text-slate-300">
+      <div class="flex items-center gap-4" dir="ltr">
+        <a href="tel:+213774004907" class="hover:text-adsAccent transition font-latin font-bold">📞 +213 774 00 49 07</a>
+        <span class="text-white/20">|</span>
+        <a href="tel:+213781838980" class="hover:text-adsAccent transition font-latin font-bold">📞 +213 781 83 89 80</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="https://www.tiktok.com/@adslab11?_r=1&_t=ZS-9BzuYNh39JI" target="_blank" rel="noopener" class="hover:text-white transition">TikTok</a>
+        <span class="text-white/20">•</span>
+        <a href="https://web.facebook.com/profile.php?id=100088237386918" target="_blank" rel="noopener" class="hover:text-white transition">Facebook</a>
+        <span class="text-white/20">•</span>
+        <a href="https://m.me/100088237386918" target="_blank" rel="noopener" class="text-indigo-400 hover:underline font-bold">Messenger</a>
+        <a href="#admin" class="bg-white/5 hover:bg-white/15 px-2 py-0.5 rounded text-[10px] text-slate-400 mr-2">الإدارة</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- الهيدر الرئيسي -->
+  <header class="sticky top-3 z-40 px-4 sm:px-6 mt-3">
+    <div class="max-w-7xl mx-auto bg-adsCard/85 backdrop-blur-xl border border-white/10 rounded-2xl px-5 py-3 flex items-center justify-between shadow-2xl">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-adsPrimary to-emerald-400 flex items-center justify-center font-latin font-extrabold text-white text-lg shadow-lg shadow-adsPrimary/30">
+          A
+        </div>
+        <div>
+          <span class="font-latin font-extrabold text-xl tracking-tight text-white block leading-none">AdsLab<span class="text-adsAccent">.</span></span>
+          <span class="text-[11px] text-slate-400 font-semibold block mt-0.5">نبني حضورك الرقمي باحترافية 🎯</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-bold text-slate-300">
+        <a href="#services" class="hover:text-white transition">خدماتنا</a>
+        <a href="#portfolio" class="hover:text-white transition">أعمالنا والعروض</a>
+        <a href="#pricing" class="hover:text-white transition">الباقات</a>
+        <a href="#order" class="hover:text-white transition">احجز خدمتك</a>
+      </nav>
+
+      <a href="https://wa.me/213774004907?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20AdsLab%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener" class="bg-adsAccent hover:bg-emerald-400 text-adsBg px-4 py-2 rounded-xl text-xs sm:text-sm font-black transition shadow-lg shadow-adsAccent/20">
+        واتساب مباشر 💬
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- الواجهة الرئيسية Hero -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 pt-14 pb-16 text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs sm:text-sm font-bold text-indigo-300 mb-6">
+        <span>🎯</span>
+        <span>تصميم مواقع • فيديوهات إعلانية • إطلاق وإدارة الحملات الممولة</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black leading-[1.2] max-w-4xl mx-auto">
+        AdsLab | نبني حضورك الرقمي باحترافية
+        <span class="text-transparent bg-clip-text bg-gradient-to-l from-indigo-400 via-purple-300 to-emerald-300 block mt-2">
+          ونحوّل الزوار إلى عملاء حقيقيين
+        </span>
+      </h1>
+
+      <p class="text-slate-400 text-sm sm:text-lg max-w-2xl mx-auto mt-6 leading-relaxed">
+        نجهّز مشروعك بمنظومة رقمية متكاملة: مواقع ويب سريعة بلوحة تحكم دون رسوم سنوية، فيديوهات إعلانية عالية الجاذبية، وحملات ممولة مستهدفة تضاعف مبيعاتك.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-4 mt-8">
+        <a href="#order" class="bg-adsPrimary hover:bg-indigo-500 text-white px-7 py-3.5 rounded-2xl font-extrabold text-sm sm:text-base shadow-xl shadow-adsPrimary/30 transition">
+          اطلب استشارة لمشروعك الآن ←
+        </a>
+        <a href="#services" class="bg-white/5 hover:bg-white/10 border border-white/10 text-white px-7 py-3.5 rounded-2xl font-bold text-sm sm:text-base transition">
+          استكشف الخدمات والباقات
+        </a>
+      </div>
+
+      <!-- أرقام ومميزات سريعة -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto mt-14">
+        <div class="bento-card rounded-2xl p-4">
+          <div class="text-2xl sm:text-3xl font-black text-adsAccent font-latin">0 DA</div>
+          <div class="text-xs text-slate-400 font-bold mt-1">رسوم استضافة سنوية</div>
+        </div>
+        <div class="bento-card rounded-2xl p-4">
+          <div class="text-2xl sm:text-3xl font-black text-white font-latin">360°</div>
+          <div class="text-xs text-slate-400 font-bold mt-1">موقع + فيديو + إعلانات</div>
+        </div>
+        <div class="bento-card rounded-2xl p-4">
+          <div class="text-2xl sm:text-3xl font-black text-indigo-400 font-latin">48h</div>
+          <div class="text-xs text-slate-400 font-bold mt-1">سرعة التنفيذ والتسليم</div>
+        </div>
+        <div class="bento-card rounded-2xl p-4">
+          <div class="text-2xl sm:text-3xl font-black text-amber-300 font-latin">ROI+</div>
+          <div class="text-xs text-slate-400 font-bold mt-1">حملات ممولة عالية العائد</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم الخدمات الاحترافية مع تحويل مباشر في كل بطاقة -->
+    <section id="services" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 border-t border-white/5">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-extrabold text-adsAccent">حلول مصممة للنمو السريع</span>
+        <h2 class="text-2xl sm:text-4xl font-black mt-2">خدماتنا الأساسية في AdsLab</h2>
+        <p class="text-slate-400 text-xs sm:text-sm mt-2">اختر الخدمة المناسبة لنشاطك وابدأ التنفيذ بضغطة زر واحدة.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+        <!-- بطاقة الخدمة 1: تصميم المواقع -->
+        <div class="bento-card rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-12 h-12 rounded-2xl bg-indigo-500/20 text-indigo-300 flex items-center justify-center text-2xl">🌐</div>
+              <span class="text-[11px] font-bold bg-indigo-500/15 text-indigo-300 px-3 py-1 rounded-full">بدون استضافة سنوية</span>
+            </div>
+            <h3 class="text-xl font-black text-white mb-3">تصميم المواقع وصفحات الهبوط</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-5">
+              مواقع إلكترونية عصرية وصفحات هبوط عالية التحويل (Landing Pages) بلوحة تحكم سهلة من هاتفك، مربوطة بواتساب وقاعدة بيانات حية وMeta Pixel.
+            </p>
+            <ul class="space-y-2 text-xs text-slate-300 mb-6">
+              <li>✓ تصميم مخصص متجاوب 100% مع الهاتف</li>
+              <li>✓ لوحة إدارة محمية لتعديل العروض والأسعار</li>
+              <li>✓ سرعة تحميل فائقة وتهيئة لمحركات البحث</li>
+            </ul>
+          </div>
+          <div class="pt-4 border-t border-white/10 flex flex-col gap-2.5">
+            <button onclick="orderService('تصميم موقع إلكتروني / صفحة هبوط')" class="w-full bg-adsPrimary hover:bg-indigo-500 text-white font-extrabold py-3 rounded-xl text-sm transition">
+              اطلب موقعك الآن ←
+            </button>
+            <a href="https://wa.me/213774004907?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20AdsLab%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A" target="_blank" rel="noopener" class="w-full bg-white/5 hover:bg-white/10 text-slate-200 text-center font-bold py-2.5 rounded-xl text-xs transition">
+              استشارة سريعة عبر واتساب
+            </a>
+          </div>
+        </div>
+
+        <!-- بطاقة الخدمة 2: فيديوهات إعلانية -->
+        <div class="bento-card rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-12 h-12 rounded-2xl bg-purple-500/20 text-purple-300 flex items-center justify-center text-2xl">🎬</div>
+              <span class="text-[11px] font-bold bg-purple-500/15 text-purple-300 px-3 py-1 rounded-full">Reels • TikTok • Ads</span>
+            </div>
+            <h3 class="text-xl font-black text-white mb-3">صناعة الفيديوهات الإعلانية</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-5">
+              إنتاج ومونتاج فيديوهات إعلانية احترافية بصياغة تسويقية (Hooks) تخطف الانتباه في أول 3 ثوانٍ وتدفع المشاهد لاتخاذ قرار الشراء أو الحجز.
+            </p>
+            <ul class="space-y-2 text-xs text-slate-300 mb-6">
+              <li>✓ كتابة سكريبت إعلاني مقنع بالدارجة أو الفصحى</li>
+              <li>✓ تعليق صوتي احترافي ومؤثرات بصرية حديثة</li>
+              <li>✓ مقاسات مخصصة لإعلانات فيسبوك، إنستغرام، وتيك توك</li>
+            </ul>
+          </div>
+          <div class="pt-4 border-t border-white/10 flex flex-col gap-2.5">
+            <button onclick="orderService('صناعة فيديو إعلاني احترافي')" class="w-full bg-adsPrimary hover:bg-indigo-500 text-white font-extrabold py-3 rounded-xl text-sm transition">
+              اطلب فيديو إعلاني ←
+            </button>
+            <a href="https://wa.me/213774004907?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20AdsLab%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A%20%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A" target="_blank" rel="noopener" class="w-full bg-white/5 hover:bg-white/10 text-slate-200 text-center font-bold py-2.5 rounded-xl text-xs transition">
+              استشارة سريعة عبر واتساب
+            </a>
+          </div>
+        </div>
+
+        <!-- بطاقة الخدمة 3: إطلاق وإدارة الحملات الممولة -->
+        <div class="bento-card rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-12 h-12 rounded-2xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-2xl">🚀</div>
+              <span class="text-[11px] font-bold bg-emerald-500/15 text-emerald-300 px-3 py-1 rounded-full">Meta Ads • Media Buying</span>
+            </div>
+            <h3 class="text-xl font-black text-white mb-3">إطلاق وإدارة الحملات الممولة</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-5">
+              إدارة متكاملة لحملاتك الإعلانية على فيسبوك وإنستغرام بأسلوب علمي يقلل تكلفة الرسالة أو الطلب ويرفع من جودة الزبائن المهتمين بخدماتك.
+            </p>
+            <ul class="space-y-2 text-xs text-slate-300 mb-6">
+              <li>✓ استهداف دقيق للجمهور المهتم في ولايتك أو كل الجزائر</li>
+              <li>✓ ربط تتبع التحويلات (Pixel & CAPI) لتحسين النتائج</li>
+              <li>✓ تحليل يومي وتطوير مستمر للحملات الرابحة</li>
+            </ul>
+          </div>
+          <div class="pt-4 border-t border-white/10 flex flex-col gap-2.5">
+            <button onclick="orderService('إطلاق وإدارة حملات إعلانية ممولة')" class="w-full bg-adsAccent hover:bg-emerald-400 text-adsBg font-black py-3 rounded-xl text-sm transition">
+              أطلق حملتك الممولة ←
+            </button>
+            <a href="https://wa.me/213774004907?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20AdsLab%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A5%D8%B7%D9%84%D8%A7%D9%82%20%D9%88%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%AD%D9%85%D9%84%D8%A9%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A%D8%A9" target="_blank" rel="noopener" class="w-full bg-white/5 hover:bg-white/10 text-slate-200 text-center font-bold py-2.5 rounded-xl text-xs transition">
+              استشارة سريعة عبر واتساب
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم الأعمال والعروض الديناميكية (تُدار من لوحة #admin) -->
+    <section id="portfolio" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 border-t border-white/5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-extrabold text-indigo-400">نماذج حية وعروض خاصة</span>
+          <h2 class="text-2xl sm:text-4xl font-black mt-2">أعمالنا المنجزة وعروضنا الحصرية</h2>
+        </div>
+        <div class="flex flex-wrap gap-2 text-xs font-bold">
+          <button onclick="filterPortfolio('الكل')" class="filter-btn bg-adsPrimary text-white px-4 py-2 rounded-xl transition">الكل</button>
+          <button onclick="filterPortfolio('مواقع')" class="filter-btn bg-white/5 hover:bg-white/10 text-slate-300 px-4 py-2 rounded-xl transition">مواقع إلكترونية</button>
+          <button onclick="filterPortfolio('فيديو')" class="filter-btn bg-white/5 hover:bg-white/10 text-slate-300 px-4 py-2 rounded-xl transition">فيديوهات إعلانية</button>
+          <button onclick="filterPortfolio('حملات')" class="filter-btn bg-white/5 hover:bg-white/10 text-slate-300 px-4 py-2 rounded-xl transition">حملات ممولة</button>
+        </div>
+      </div>
+
+      <div id="portfolioGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- يتم تحميل البطاقات ديناميكياً من Google Sheets أو عرض النماذج الافتراضية -->
+      </div>
+    </section>
+
+    <!-- الباقات الجاهزة مع زر تحويل في كل باقة -->
+    <section id="pricing" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 border-t border-white/5">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-extrabold text-adsAccent">باقات تناسب مرحلة مشروعك</span>
+        <h2 class="text-2xl sm:text-4xl font-black mt-2">اختر الباقة المناسبة وانطلق اليوم</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+        <!-- باقة 1 -->
+        <div class="bento-card rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-slate-400">باقة الانطلاقة</span>
+            <h3 class="text-xl font-black mt-1">موقع إلكتروني متكامل</h3>
+            <div class="text-3xl font-black text-white my-4">35,000 <span class="text-sm font-bold text-slate-400">دج / لمرة واحدة</span></div>
+            <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300 mb-6">
+              <li>✓ موقع احترافي متجاوب مع الهاتف</li>
+              <li>✓ لوحة تحكم محمية بكلمة مرور</li>
+              <li>✓ ربط مباشر مع واتساب و Google Sheets</li>
+              <li>✓ استضافة مجانية مدى الحياة</li>
+            </ul>
+          </div>
+          <button onclick="orderService('باقة الانطلاقة - موقع متكامل (35,000 دج)')" class="w-full bg-white/10 hover:bg-adsPrimary text-white font-extrabold py-3.5 rounded-xl text-sm transition">
+            اختر باقة الانطلاقة ←
+          </button>
+        </div>
+
+        <!-- باقة 2 -->
+        <div class="bento-card rounded-3xl p-7 border-adsPrimary/60 bg-indigo-950/25 flex flex-col justify-between relative">
+          <span class="absolute -top-3 left-6 bg-adsPrimary text-white text-[11px] font-black px-3 py-1 rounded-full">الأكثر طلباً للمشاريع</span>
+          <div>
+            <span class="text-xs font-bold text-indigo-300">باقة النمو الشاملة</span>
+            <h3 class="text-xl font-black mt-1">موقع + فيديو إعلاني + حملة</h3>
+            <div class="text-3xl font-black text-white my-4">65,000 <span class="text-sm font-bold text-slate-400">دج</span></div>
+            <ul class="space-y-2.5 text-xs sm:text-sm text-slate-200 mb-6">
+              <li>✓ موقع أو صفحة هبوط عالية التحويل + لوحة تحكم</li>
+              <li>✓ فيديو إعلاني احترافي بصياغة تسويقية</li>
+              <li>✓ ربط Meta Pixel وإطلاق حملة ممولة متكاملة</li>
+              <li>✓ مرافقة ومتابعة لتحقيق أفضل عائد مبيعات</li>
+            </ul>
+          </div>
+          <button onclick="orderService('باقة النمو الشاملة - موقع + فيديو + حملة (65,000 دج)')" class="w-full bg-adsPrimary hover:bg-indigo-500 text-white font-extrabold py-3.5 rounded-xl text-sm shadow-lg shadow-adsPrimary/30 transition">
+            احجز باقة النمو الشاملة ←
+          </button>
+        </div>
+
+        <!-- باقة 3 -->
+        <div class="bento-card rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-emerald-300">باقة الإعلانات والمحتوى</span>
+            <h3 class="text-xl font-black mt-1">فيديوهات + إدارة حملات</h3>
+            <div class="text-3xl font-black text-white my-4">حسب الطلب <span class="text-sm font-bold text-slate-400">/ شهرياً</span></div>
+            <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300 mb-6">
+              <li>✓ إنتاج فيديوهات إعلانية دورية لصفحتك</li>
+              <li>✓ إعداد وإدارة حملات فيسبوك وإنستغرام</li>
+              <li>✓ تحسين تكلفة الرسالة والطلب باستمرار</li>
+              <li>✓ تقارير أداء واضحة بالنتائج المحققة</li>
+            </ul>
+          </div>
+          <button onclick="orderService('باقة الإعلانات والمحتوى - فيديوهات + إدارة حملات')" class="w-full bg-white/10 hover:bg-adsAccent hover:text-adsBg text-white font-extrabold py-3.5 rounded-xl text-sm transition">
+            اطلب عرضاً مخصصاً ←
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- نموذج الطلب المباشر -->
+    <section id="order" class="max-w-3xl mx-auto px-4 sm:px-6 py-16 border-t border-white/5">
+      <div class="bento-card rounded-3xl p-6 sm:p-10">
+        <div class="text-center mb-8">
+          <span class="text-xs font-extrabold text-adsAccent">ابدأ الآن</span>
+          <h2 class="text-2xl sm:text-3xl font-black mt-1">أرسل طلبك وسنتواصل معك فوراً</h2>
+          <p class="text-slate-400 text-xs sm:text-sm mt-2">سيتم حفظ طلبك وتوجيهك مباشرة لمحادثة فريق <span class="font-latin text-white font-bold">AdsLab</span>.</p>
+        </div>
+
+        <form id="leadForm" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="leadName" class="block text-xs font-bold text-slate-300 mb-1.5">الاسم أو اسم النشاط التجاري *</label>
+              <input id="leadName" type="text" required placeholder="مثال: شركة النور / متجر الأناقة" class="w-full px-4 py-3 rounded-xl bg-adsBg border border-white/15 text-sm text-white focus:outline-none focus:border-adsPrimary">
+            </div>
+            <div>
+              <label for="leadPhone" class="block text-xs font-bold text-slate-300 mb-1.5">رقم الهاتف / واتساب *</label>
+              <input id="leadPhone" type="tel" required placeholder="07XX XX XX XX" class="w-full px-4 py-3 rounded-xl bg-adsBg border border-white/15 text-sm text-white focus:outline-none focus:border-adsPrimary">
+            </div>
+          </div>
+
+          <div>
+            <label for="leadService" class="block text-xs font-bold text-slate-300 mb-1.5">الخدمة أو الباقة المطلوبة *</label>
+            <input id="leadService" type="text" required placeholder="تصميم موقع / فيديو إعلاني / حملة ممولة" class="w-full px-4 py-3 rounded-xl bg-adsBg border border-white/15 text-sm text-white focus:outline-none focus:border-adsPrimary">
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+            <button type="submit" class="w-full bg-adsPrimary hover:bg-indigo-500 text-white font-black py-3.5 rounded-2xl text-sm shadow-xl shadow-adsPrimary/25 transition">
+              تأكيد الطلب عبر واتساب 💬
+            </button>
+            <a href="https://m.me/100088237386918" target="_blank" rel="noopener" class="w-full bg-white/10 hover:bg-white/15 text-white font-extrabold py-3.5 rounded-2xl text-sm text-center transition">
+              تواصل عبر Messenger
+            </a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- الفوتر بجميع بيانات التواصل -->
+  <footer class="border-t border-white/10 bg-adsCard/60 py-10 px-4">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 items-center text-center md:text-right">
+      <div>
+        <div class="font-latin font-extrabold text-2xl text-white">AdsLab<span class="text-adsAccent">.</span></div>
+        <p class="text-xs text-slate-400 mt-2">نبني حضورك الرقمي باحترافية 🎯 — تصميم مواقع • فيديوهات إعلانية • إطلاق وإدارة الحملات الممولة.</p>
+      </div>
+
+      <div class="space-y-1.5 text-xs sm:text-sm font-bold text-slate-300" dir="ltr">
+        <div><a href="tel:+213774004907" class="hover:text-adsAccent transition">📞 +213 774 00 49 07</a></div>
+        <div><a href="tel:+213781838980" class="hover:text-adsAccent transition">📞 +213 781 83 89 80</a></div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center md:justify-end gap-3 text-xs font-bold">
+        <a href="https://www.tiktok.com/@adslab11?_r=1&_t=ZS-9BzuYNh39JI" target="_blank" rel="noopener" class="bg-white/5 hover:bg-white/15 px-4 py-2 rounded-xl transition">TikTok @adslab11</a>
+        <a href="https://web.facebook.com/profile.php?id=100088237386918" target="_blank" rel="noopener" class="bg-white/5 hover:bg-white/15 px-4 py-2 rounded-xl transition">Facebook</a>
+        <a href="https://m.me/100088237386918" target="_blank" rel="noopener" class="bg-adsPrimary/20 text-indigo-300 hover:bg-adsPrimary/30 px-4 py-2 rounded-xl transition">Messenger</a>
+      </div>
+    </div>
+    <div class="text-center text-[11px] text-slate-500 mt-8 pt-6 border-t border-white/5">
+      © 2026 AdsLab — جميع الحقوق محفوظة.
+    </div>
+  </footer>
+
+  <!-- نافذة لوحة الإدارة المحمية (#admin) -->
+  <div id="adminModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-adsCard border border-white/15 rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl my-8">
+      <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
+        <h3 class="text-lg sm:text-xl font-black text-white">لوحة إدارة <span class="font-latin text-indigo-400">AdsLab</span></h3>
+        <button onclick="closeAdmin()" class="text-slate-400 hover:text-white text-xl font-bold px-2">✕</button>
+      </div>
+
+      <!-- شاشة تسجيل الدخول بكلمة المرور -->
+      <div id="adminLoginBox" class="space-y-4">
+        <p class="text-xs sm:text-sm text-slate-300">أدخل كلمة المرور لإضافة أو حذف الأعمال والعروض في الموقع:</p>
+        <input id="adminPassInput" type="password" placeholder="كلمة المرور (الافتراضية: 2026)" class="w-full px-4 py-3 rounded-xl bg-adsBg border border-white/15 text-sm text-white focus:outline-none focus:border-adsPrimary">
+        <button onclick="verifyAdmin()" class="w-full bg-adsPrimary hover:bg-indigo-500 text-white font-black py-3 rounded-xl text-sm transition">
+          دخول إلى لوحة الإدارة
+        </button>
+      </div>
+
+      <!-- محتوى لوحة التحكم بعد التحقق -->
+      <div id="adminPanelBox" class="hidden space-y-6">
+        <form id="addOfferForm" class="space-y-3 bg-adsBg/70 p-4 rounded-2xl border border-white/10">
+          <h4 class="text-sm font-black text-adsAccent">+ إضافة عمل جديد أو عرض خاص</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <input id="offTitle" type="text" required placeholder="عنوان المشروع أو العرض" class="px-3 py-2.5 rounded-xl bg-adsCard border border-white/10 text-xs text-white">
+            <select id="offCat" class="px-3 py-2.5 rounded-xl bg-adsCard border border-white/10 text-xs text-white">
+              <option value="مواقع">مواقع إلكترونية</option>
+              <option value="فيديو">فيديوهات إعلانية</option>
+              <option value="حملات">حملات ممولة</option>
+            </select>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <input id="offPrice" type="text" placeholder="السعر أو الوسم (مثال: مشروع حي / 45,000 دج)" class="px-3 py-2.5 rounded-xl bg-adsCard border border-white/10 text-xs text-white">
+            <input id="offLink" type="url" placeholder="رابط المعاينة المباشرة (اختياري)" class="px-3 py-2.5 rounded-xl bg-adsCard border border-white/10 text-xs text-white">
+          </div>
+          <input id="offImg" type="url" placeholder="رابط صورة العرض المباشر (اختياري)" class="w-full px-3 py-2.5 rounded-xl bg-adsCard border border-white/10 text-xs text-white">
+          <textarea id="offDesc" rows="2" required placeholder="وصف مختصر للمشروع أو العرض..." class="w-full px-3 py-2.5 rounded-xl bg-adsCard border border-white/10 text-xs text-white"></textarea>
+          <button type="submit" id="saveOfferBtn" class="w-full bg-adsAccent hover:bg-emerald-400 text-adsBg font-black py-2.5 rounded-xl text-xs transition">
+            نشر في الموقع وحفظ في قاعدة البيانات
+          </button>
+        </form>
+
+        <div>
+          <h4 class="text-sm font-black text-white mb-3">العناصر المنشورة حالياً:</h4>
+          <div id="adminItemsList" class="space-y-2 max-h-60 overflow-y-auto"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ضع رابط Google Apps Script Web App URL هنا بعد نشره
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzvnTLp8OIJbFvEdLMhNf2X3NNr5n9HwjaINyEytt5nIgdWRkNi7AUaJGj7M3c3dCUA/exec";
+    const WHATSAPP_MAIN = "213774004907";
+
+    // أعمال افتراضية احترافية تظهر تلقائياً حتى تضيف أعمالك من لوحة الإدارة
+    const DEFAULT_ITEMS = [
+      {
+        id: "demo-1",
+        title: "وكالة الوثيق للسياحة والأسفار — القبة",
+        category: "مواقع",
+        price: "موقع حي + لوحة إدارة",
+        desc: "تصميم موقع تعريفي ونظام حجز عمرة ورحلات مربوط بقاعدة بيانات حية ولوحة تحكم محمية بكلمة سر.",
+        image: "",
+        link: "https://alwathik-voyages.vercel.app"
+      },
+      {
+        id: "demo-2",
+        title: "معرض لاسويس للسيارات — الوادي",
+        category: "مواقع",
+        price: "تطبيق ويب للمخزون",
+        desc: "منصة عرض سيارات تفاعلية مع تحديث فوري للأسعار والمواصفات ومزامنة كاملة مع Google Sheets.",
+        image: "",
+        link: "https://lasuisse39.vercel.app"
+      },
+      {
+        id: "demo-3",
+        title: "باقة إطلاق متجر إلكتروني + إعلانات",
+        category: "حملات",
+        price: "عرض متكامل",
+        desc: "بناء صفحة هبوط عالية التحويل + فيديو إعلاني بالدارجة + إطلاق حملات Meta Ads لجلب الطلبات.",
+        image: "",
+        link: ""
+      }
+    ];
+
+    let allOffers = [...DEFAULT_ITEMS];
+    let savedAdminPass = "";
+
+    async function loadOffers() {
+      if (!SCRIPT_URL) {
+        renderPortfolio(allOffers);
+        return;
+      }
+      try {
+        const res = await fetch(SCRIPT_URL);
+        const data = await res.json();
+        if (data.status === "success" && data.offers && data.offers.length > 0) {
+          allOffers = data.offers;
+        }
+      } catch (e) {}
+      renderPortfolio(allOffers);
+    }
+
+    function renderPortfolio(items) {
+      const grid = document.getElementById("portfolioGrid");
+      grid.innerHTML = items.map(item => `
+        <div class="bento-card rounded-3xl overflow-hidden flex flex-col justify-between">
+          <div>
+            ${item.image ? `<img src="${item.image}" alt="${item.title}" class="w-full h-44 object-cover border-b border-white/10" loading="lazy">` : ""}
+            <div class="p-6">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="bg-indigo-500/15 text-indigo-300 text-[11px] font-extrabold px-3 py-1 rounded-full">${item.category}</span>
+                ${item.price ? `<span class="text-xs font-bold text-adsAccent">${item.price}</span>` : ""}
+              </div>
+              <h3 class="text-lg font-black text-white mb-2">${item.title}</h3>
+              <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">${item.desc}</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-3 border-t border-white/5 flex flex-col gap-2">
+            <button onclick="orderService('${item.title.replace(/'/g, "")}')" class="w-full bg-adsPrimary hover:bg-indigo-500 text-white font-extrabold py-2.5 rounded-xl text-xs transition">
+              اطلب عملاً مشابهاً الآن ←
+            </button>
+            ${item.link ? `
+              <a href="${item.link}" target="_blank" rel="noopener" class="w-full bg-white/5 hover:bg-white/10 text-slate-200 text-center font-bold py-2 rounded-xl text-xs transition">
+                معاينة الرابط الحي ↗
+              </a>
+            ` : ""}
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function filterPortfolio(cat) {
+      document.querySelectorAll(".filter-btn").forEach(btn => {
+        btn.classList.remove("bg-adsPrimary", "text-white");
+        btn.classList.add("bg-white/5", "text-slate-300");
+      });
+      event.target.classList.remove("bg-white/5", "text-slate-300");
+      event.target.classList.add("bg-adsPrimary", "text-white");
+
+      if (cat === "الكل") {
+        renderPortfolio(allOffers);
+      } else {
+        renderPortfolio(allOffers.filter(o => o.category === cat));
+      }
+    }
+
+    function orderService(serviceName) {
+      document.getElementById("leadService").value = serviceName;
+      document.getElementById("order").scrollIntoView({ behavior: "smooth" });
+      setTimeout(() => document.getElementById("leadName").focus(), 400);
+    }
+
+    document.getElementById("leadForm").addEventListener("submit", async function(e) {
+      e.preventDefault();
+      const name = document.getElementById("leadName").value.trim();
+      const phone = document.getElementById("leadPhone").value.trim();
+      const service = document.getElementById("leadService").value.trim();
+
+      if (SCRIPT_URL) {
+        try {
+          await fetch(SCRIPT_URL, {
+            method: "POST",
+            body: JSON.stringify({ action: "book", name, phone, service })
+          });
+        } catch (err) {}
+      }
+
+      const msg = `السلام عليكم فريق AdsLab 🎯\nأرغب في طلب الخدمة التالية:\n• الخدمة: ${service}\n• الاسم / النشاط: ${name}\n• الهاتف: ${phone}`;
+      window.open(`https://wa.me/${WHATSAPP_MAIN}?text=${encodeURIComponent(msg)}`, "_blank");
+      this.reset();
+    });
+
+    // إدارة لوحة التحكم (#admin)
+    function checkHash() {
+      if (window.location.hash === "#admin") {
+        document.getElementById("adminModal").classList.remove("hidden");
+      }
+    }
+    window.addEventListener("hashchange", checkHash);
+    window.addEventListener("DOMContentLoaded", () => {
+      checkHash();
+      loadOffers();
+    });
+
+    function closeAdmin() {
+      document.getElementById("adminModal").classList.add("hidden");
+      history.replaceState(null, null, " ");
+    }
+
+    function verifyAdmin() {
+      const pass = document.getElementById("adminPassInput").value.trim();
+      if (!pass) return;
+      savedAdminPass = pass;
+      document.getElementById("adminLoginBox").classList.add("hidden");
+      document.getElementById("adminPanelBox").classList.remove("hidden");
+      renderAdminList();
+    }
+
+    function renderAdminList() {
+      const list = document.getElementById("adminItemsList");
+      list.innerHTML = allOffers.map(item => `
+        <div class="flex items-center justify-between bg-adsBg p-3 rounded-xl border border-white/10 text-xs">
+          <div>
+            <span class="font-bold text-white block">${item.title}</span>
+            <span class="text-slate-400 text-[11px]">${item.category} • ${item.price || ""}</span>
+          </div>
+          ${!String(item.id).startsWith("demo-") ? `
+            <button onclick="deleteOffer('${item.id}')" class="bg-red-500/20 hover:bg-red-500 text-red-300 hover:text-white px-3 py-1.5 rounded-lg font-bold transition">حذف</button>
+          ` : `<span class="text-[10px] text-slate-500">افتراضي</span>`}
+        </div>
+      `).join("");
+    }
+
+    document.getElementById("addOfferForm").addEventListener("submit", async function(e) {
+      e.preventDefault();
+      if (!SCRIPT_URL) {
+        alert("يرجى وضع رابط Google Apps Script في الكود أولاً لتفعيل الحفظ السحابي.");
+        return;
+      }
+      const btn = document.getElementById("saveOfferBtn");
+      btn.textContent = "جاري الحفظ...";
+      btn.disabled = true;
+
+      const payload = {
+        action: "add",
+        password: savedAdminPass,
+        title: document.getElementById("offTitle").value.trim(),
+        category: document.getElementById("offCat").value,
+        price: document.getElementById("offPrice").value.trim(),
+        link: document.getElementById("offLink").value.trim(),
+        image: document.getElementById("offImg").value.trim(),
+        desc: document.getElementById("offDesc").value.trim()
+      };
+
+      try {
+        const res = await fetch(SCRIPT_URL, { method: "POST", body: JSON.stringify(payload) });
+        const data = await res.json();
+        if (data.status === "success") {
+          this.reset();
+          await loadOffers();
+          renderAdminList();
+          alert("تمت إضافة العنصر بنجاح!");
+        } else {
+          alert(data.message || "كلمة المرور غير صحيحة");
+        }
+      } catch (err) {
+        alert("حدث خطأ في الاتصال بالسيرفر");
+      }
+      btn.textContent = "نشر في الموقع وحفظ في قاعدة البيانات";
+      btn.disabled = false;
+    });
+
+    async function deleteOffer(id) {
+      if (!confirm("هل أنت متأكد من حذف هذا العنصر؟")) return;
+      try {
+        const res = await fetch(SCRIPT_URL, {
+          method: "POST",
+          body: JSON.stringify({ action: "delete", password: savedAdminPass, id })
+        });
+        const data = await res.json();
+        if (data.status === "success") {
+          await loadOffers();
+          renderAdminList();
+        } else {
+          alert(data.message || "كلمة المرور غير صحيحة");
+        }
+      } catch (err) {}
+    }
+  </script>
+</body>
+</html>
