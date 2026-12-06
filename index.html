@@ -536,16 +536,24 @@
       setTimeout(() => document.getElementById("leadName").focus(), 400);
     }
 
-    document.getElementById("leadForm").addEventListener("submit", async function(e) {
+   document.getElementById("leadForm").addEventListener("submit", async function(e) {
       e.preventDefault();
+      const btn = this.querySelector("button[type='submit']");
+      const origText = btn.textContent;
+      btn.textContent = "جاري حفظ طلبك وتحويلك لواتساب...";
+      btn.disabled = true;
+
       const name = document.getElementById("leadName").value.trim();
       const phone = document.getElementById("leadPhone").value.trim();
       const service = document.getElementById("leadService").value.trim();
 
-      if (SCRIPT_URL) {
+      if (SCRIPT_URL && SCRIPT_URL.startsWith("https://")) {
         try {
           await fetch(SCRIPT_URL, {
             method: "POST",
+            mode: "no-cors",
+            keepalive: true,
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
             body: JSON.stringify({ action: "book", name, phone, service })
           });
         } catch (err) {}
@@ -553,7 +561,10 @@
 
       const msg = `السلام عليكم فريق AdsLab 🎯\nأرغب في طلب الخدمة التالية:\n• الخدمة: ${service}\n• الاسم / النشاط: ${name}\n• الهاتف: ${phone}`;
       window.open(`https://wa.me/${WHATSAPP_MAIN}?text=${encodeURIComponent(msg)}`, "_blank");
+
       this.reset();
+      btn.textContent = origText;
+      btn.disabled = false;
     });
 
     // إدارة لوحة التحكم (#admin)
