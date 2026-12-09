@@ -238,25 +238,76 @@
       </div>
     </section>
 
-    <!-- قسم الأعمال والعروض الديناميكية (تُدار من لوحة #admin) -->
-    <section id="portfolio" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 border-t border-white/5">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
-        <div>
-          <span class="text-xs font-extrabold text-indigo-400">نماذج حية وعروض خاصة</span>
-          <h2 class="text-2xl sm:text-4xl font-black mt-2">أعمالنا المنجزة وعروضنا الحصرية</h2>
-        </div>
-        <div class="flex flex-wrap gap-2 text-xs font-bold">
-          <button onclick="filterPortfolio('الكل')" class="filter-btn bg-adsPrimary text-white px-4 py-2 rounded-xl transition">الكل</button>
-          <button onclick="filterPortfolio('مواقع')" class="filter-btn bg-white/5 hover:bg-white/10 text-slate-300 px-4 py-2 rounded-xl transition">مواقع إلكترونية</button>
-          <button onclick="filterPortfolio('فيديو')" class="filter-btn bg-white/5 hover:bg-white/10 text-slate-300 px-4 py-2 rounded-xl transition">فيديوهات إعلانية</button>
-          <button onclick="filterPortfolio('حملات')" class="filter-btn bg-white/5 hover:bg-white/10 text-slate-300 px-4 py-2 rounded-xl transition">حملات ممولة</button>
-        </div>
-      </div>
+<!-- قسم شريط الأعمال المتحرك بالأيقونات (يُدار من لوحة #admin) -->
+<section id="portfolio" class="py-16 border-t border-white/10 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 mb-10 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+    <div>
+      <span class="text-xs font-extrabold text-indigo-400">نماذج حية وعروض خاصة</span>
+      <h2 class="text-2xl sm:text-4xl font-black text-white mt-2">أعمالنا المنجزة ومنصات عملائنا</h2>
+    </div>
+    <span class="text-xs font-bold text-slate-400">مرّر الفأرة لإيقاف الحركة واضغط للمعاينة ↗</span>
+  </div>
 
-      <div id="portfolioGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
-        <!-- يتم تحميل البطاقات ديناميكياً من Google Sheets أو عرض النماذج الافتراضية -->
-      </div>
-    </section>
+  <!-- حاوية الشريط المتحرك -->
+  <div class="adslab-marquee-wrapper">
+    <div id="portfolioGrid" class="adslab-marquee-track"></div>
+  </div>
+
+  <style>
+    .adslab-marquee-wrapper {
+      width: 100%;
+      overflow: hidden;
+      padding: 0.75rem 0;
+      mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent);
+      -webkit-mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent);
+    }
+    .adslab-marquee-track {
+      display: flex;
+      gap: 1.25rem;
+      width: max-content;
+      animation: adslabTicker 30s linear infinite;
+    }
+    .adslab-marquee-wrapper:hover .adslab-marquee-track {
+      animation-play-state: paused;
+    }
+    @keyframes adslabTicker {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(50%); }
+    }
+    .icon-project-pill {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 18px;
+      padding: 0.9rem 1.35rem;
+      min-width: 280px;
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+    .icon-project-pill:hover {
+      border-color: #818cf8;
+      background: rgba(99, 102, 241, 0.12);
+      transform: translateY(-3px);
+    }
+    .pill-icon-img {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      object-fit: cover;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: #1e293b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      color: #818cf8;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+  </style>
+</section>
 
     <!-- الباقات الجاهزة مع زر تحويل في كل باقة -->
     <section id="pricing" class="max-w-7xl mx-auto px-4 sm:px-6 py-16 border-t border-white/5">
@@ -440,35 +491,53 @@
     const WHATSAPP_MAIN = "213774004907";
 
     // أعمال افتراضية احترافية تظهر تلقائياً حتى تضيف أعمالك من لوحة الإدارة
-    const DEFAULT_ITEMS = [
-      {
-        id: "demo-1",
-        title: "وكالة الوثيق للسياحة والأسفار — القبة",
-        category: "مواقع",
-        price: "موقع حي + لوحة إدارة",
-        desc: "تصميم موقع تعريفي ونظام حجز عمرة ورحلات مربوط بقاعدة بيانات حية ولوحة تحكم محمية بكلمة سر.",
-        image: "",
-        link: "https://alwathik-voyages.vercel.app"
-      },
-      {
-        id: "demo-2",
-        title: "معرض لاسويس للسيارات — الوادي",
-        category: "مواقع",
-        price: "تطبيق ويب للمخزون",
-        desc: "منصة عرض سيارات تفاعلية مع تحديث فوري للأسعار والمواصفات ومزامنة كاملة مع Google Sheets.",
-        image: "",
-        link: "https://lasuisse39.vercel.app"
-      },
-      {
-        id: "demo-3",
-        title: "باقة إطلاق متجر إلكتروني + إعلانات",
-        category: "حملات",
-        price: "عرض متكامل",
-        desc: "بناء صفحة هبوط عالية التحويل + فيديو إعلاني بالدارجة + إطلاق حملات Meta Ads لجلب الطلبات.",
-        image: "",
-        link: ""
-      }
-    ];
+   const DEFAULT_ITEMS = [
+  {
+    id: "demo-1",
+    title: "وكالة الوثيق للسياحة والأسفار",
+    category: "سياحة وعمرة",
+    price: "موقع حي + لوحة إدارة",
+    desc: "منصة حجز عمرة ورحلات مربوطة بقاعدة بيانات ولوحة تحكم.",
+    image: "https://i.ibb.co/vCrwmPBR/597947211-1524625762313235-8899578667604351974-n.jpg",
+    link: "https://alwathik-voyages.vercel.app"
+  },
+  {
+    id: "demo-2",
+    title: "معرض لاسويس للسيارات - الوادي",
+    category: "معارض وتجارة",
+    price: "تطبيق ويب للمخزون",
+    desc: "منصة عرض سيارات تفاعلية مع تحديث فوري للأسعار والمواصفات.",
+    image: "",
+    link: "https://lasuisse19.vercel.app"
+  },
+  {
+    id: "demo-3",
+    title: "وكالة الحرمين للسياحة",
+    category: "سياحة وعمرة",
+    price: "موقع حي + لوحة إدارة",
+    desc: "بوابة حجز رحلات العمرة والأسفار بتصميم ملكي ولوحة تحكم.",
+    image: "https://i.ibb.co/5WXZKMD1/884460706-122150570367344823-8979344804502211381-n.jpg",
+    link: "https://alharamaintours16.vercel.app"
+  },
+  {
+    id: "demo-4",
+    title: "Lekhchine Travel & Service",
+    category: "رحلات وتذاكر",
+    price: "منصة سفر تفاعلية",
+    desc: "موقع رحلات منظمة داخل وخارج البلاد مع طلب تسعيرة مخصصة.",
+    image: "https://i.ibb.co/5WXZKMD1/884460706-122150570367344823-8979344804502211381-n.jpg",
+    link: "https://lekhchine-travel.vercel.app"
+  },
+  {
+    id: "demo-5",
+    title: "EL SOULTAN GYM",
+    category: "نادي رياضي فاخر",
+    price: "موقع تعريفي واشتراكات",
+    desc: "واجهة احترافية لنادي رياضي وفنون قتالية مع حجز مباشر.",
+    image: "https://i.ibb.co/sdGK4PDh/Gemini-Generated-Image-e1tqjfe1tqjfe1tq.jpg",
+    link: "https://elsoultan-gym.vercel.app"
+  }
+];
 
     let allOffers = [...DEFAULT_ITEMS];
     let savedAdminPass = "";
@@ -488,34 +557,35 @@
       renderPortfolio(allOffers);
     }
 
-    function renderPortfolio(items) {
-      const grid = document.getElementById("portfolioGrid");
-      grid.innerHTML = items.map(item => `
-        <div class="bento-card rounded-3xl overflow-hidden flex flex-col justify-between">
-          <div>
-            ${item.image ? `<img src="${item.image}" alt="${item.title}" class="w-full h-44 object-cover border-b border-white/10" loading="lazy">` : ""}
-            <div class="p-6">
-              <div class="flex items-center justify-between gap-2 mb-3">
-                <span class="bg-indigo-500/15 text-indigo-300 text-[11px] font-extrabold px-3 py-1 rounded-full">${item.category}</span>
-                ${item.price ? `<span class="text-xs font-bold text-adsAccent">${item.price}</span>` : ""}
-              </div>
-              <h3 class="text-lg font-black text-white mb-2">${item.title}</h3>
-              <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">${item.desc}</p>
-            </div>
-          </div>
-          <div class="px-6 pb-6 pt-3 border-t border-white/5 flex flex-col gap-2">
-            <button onclick="orderService('${item.title.replace(/'/g, "")}')" class="w-full bg-adsPrimary hover:bg-indigo-500 text-white font-extrabold py-2.5 rounded-xl text-xs transition">
-              اطلب عملاً مشابهاً الآن ←
-            </button>
-            ${item.link ? `
-              <a href="${item.link}" target="_blank" rel="noopener" class="w-full bg-white/5 hover:bg-white/10 text-slate-200 text-center font-bold py-2 rounded-xl text-xs transition">
-                معاينة الرابط الحي ↗
-              </a>
-            ` : ""}
-          </div>
+ function renderPortfolio(items) {
+  const grid = document.getElementById("portfolioGrid");
+  if (!grid) return;
+
+  // تكرار العناصر مرتين لضمان حركة دائرية مستمرة بدون فراغ
+  const loopItems = [...items, ...items];
+
+  grid.innerHTML = loopItems.map(item => {
+    const iconHtml = item.image
+      ? `<img src="${item.image}" alt="${item.title}" class="pill-icon-img" onerror="this.outerHTML='<div class=\\'pill-icon-img\\'>${item.title.charAt(0)}</div>'">`
+      : `<div class="pill-icon-img">${item.title.charAt(0)}</div>`;
+
+    const targetLink = item.link || "#contact";
+    const targetAttr = item.link ? `target="_blank" rel="noopener"` : "";
+
+    return `
+      <a href="${targetLink}" ${targetAttr} class="icon-project-pill">
+        ${iconHtml}
+        <div style="display:flex; flex-direction:column; gap:2px;">
+          <strong style="color:#fff; font-size:0.95rem;">${item.title}</strong>
+          <span style="color:#94a3b8; font-size:0.75rem;">${item.category} ${item.price ? '• ' + item.price : ''}</span>
         </div>
-      `).join("");
-    }
+        <span style="margin-right:auto; font-size:0.7rem; font-weight:800; color:#34d399; background:rgba(52,211,153,0.12); padding:4px 10px; border-radius:99px;">
+          ${item.link ? 'معاينة ↗' : 'اطلب الآن'}
+        </span>
+      </a>
+    `;
+  }).join("");
+}
 
     function filterPortfolio(cat) {
       document.querySelectorAll(".filter-btn").forEach(btn => {
